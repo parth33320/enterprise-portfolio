@@ -5783,6 +5783,23 @@ This file serves as the canonical record of architectural decisions, visual layo
 === _job_queue/history_registry.json ===
 [
   {
+    "companyName": "Tandem ChineseXJapanese Language Learning Game",
+    "sector": "Custom Upload",
+    "jobTitle": "",
+    "reqId": "",
+    "painPoint": "Custom uploaded demonstration.",
+    "solution": "Published via portfolio admin modal (YouTube).",
+    "beforeCost": 0,
+    "afterCosts": 0,
+    "investmentCost": 0,
+    "cpi": 1,
+    "spi": 1,
+    "piPredictability": 100,
+    "gifAsset": "https://www.youtube.com/watch?v=hmOW5Gs1K00&t=59s",
+    "pinned": false,
+    "implementationSchedule": "N/A"
+  },
+  {
     "companyName": "JIRA-ROVO-AI Car Safety-Software SLA AI Updates",
     "sector": "Custom Upload",
     "jobTitle": "",
