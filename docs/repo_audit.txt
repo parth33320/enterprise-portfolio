@@ -5814,7 +5814,7 @@ This file serves as the canonical record of architectural decisions, visual layo
     "spi": 1.08,
     "piPredictability": 96,
     "gifAsset": "docs/assets/wb-uipath-2026.gif",
-    "pinned": true
+    "pinned": false
   },
   {
     "companyName": "Villanova University",
